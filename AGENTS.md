@@ -2,6 +2,14 @@
 
 lmnum is a single-executable lmscript `_lmcode_` host for numerical computing (Eigen, SUNDIALS CVODE/KINSOL, integration, root finding, optimization, fitting). Scripts drive it through an embedded schema; there is no user CLI beyond the lmcode flags.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmnum
+depends_on: lmctl-ai/.github, lmctl-ai/lmcode-cpp, lmctl-ai/lmplot
+dependents: lmctl-ai/lmgallery
+```
+
 ## Start here
 
 - Read `durable-memory/index.md` first: it has a 60-second takeover, a document map and the build, test, CI and release notes.
